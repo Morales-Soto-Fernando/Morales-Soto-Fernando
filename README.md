@@ -19,9 +19,9 @@ I enjoy learning new things, creating projects, listening to music, watching ani
 - 🌐 Interested in web development and technology
 - 🗄️ Learning about databases and backend development
 - 🎧 I enjoy listening to music
-- 🎮 I like playing video games
-- 📖 I enjoy reading
 - 🌸 I like watching anime
+- 📖 I enjoy reading
+- 🎮 I like playing video games
 - 📚 Always learning and improving through projects
 
 ---
@@ -37,6 +37,7 @@ I enjoy learning new things, creating projects, listening to music, watching ani
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
@@ -70,9 +71,11 @@ Practice projects related to data management, queries and backend connections.
 
 <div align="center">
 
-![Fernando's GitHub stats](https://github-readme-stats.vercel.app/api?username=Morales-Soto-Fernando&show_icons=true&theme=tokyonight)
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=Morales-Soto-Fernando&show_icons=true&theme=tokyonight&hide_border=true" />
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Morales-Soto-Fernando&layout=compact&theme=tokyonight)
+<br><br>
+
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Morales-Soto-Fernando&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
