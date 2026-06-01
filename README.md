@@ -1,9 +1,8 @@
 <div align="center">
 
-# Hi, I'm Fernando Morales 👋
+# Hi, I'm Fernando 
 
 ### Computer Engineering Student | Developer | Technology Enthusiast
-
 
 
 </div>
@@ -52,6 +51,47 @@ Small websites and applications created while learning frontend and backend tech
 
 ### 🗄️ Databases
 Practice projects related to data management, queries and backend connections.
+
+---
+
+## ⚙️ GitHub Analytics
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📊 My GitHub Profile</h3>
+
+<p align="left">
+⭐ <b>Total Stars:</b> In progress<br>
+🔁 <b>Total Commits:</b> Learning every day<br>
+🔀 <b>Total PRs:</b> Building experience<br>
+🐛 <b>Total Issues:</b> Practicing collaboration<br>
+📦 <b>Projects:</b> Academic and personal projects
+</p>
+
+<p align="center">
+  <b>Current Level</b><br><br>
+  <img src="https://img.shields.io/badge/Level-Student_Developer-blueviolet?style=for-the-badge" />
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">💻 My Programming Languages</h3>
+
+<p align="left">
+🟧 <b>HTML</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ████████░░ 80%<br>
+🎨 <b>CSS</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ███████░░░ 70%<br>
+🟨 <b>JavaScript</b> &nbsp; ██████░░░░ 60%<br>
+🐍 <b>Python</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ██████░░░░ 60%<br>
+☕ <b>Java</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; █████░░░░░ 50%<br>
+🔵 <b>C</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; █████░░░░░ 50%
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
