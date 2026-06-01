@@ -57,25 +57,26 @@ Practice projects related to data management, queries and backend connections.
 
 ---
 
-## 🎯 Hobbies and Interests
+## 📚 Currently Learning
 
 <div align="center">
 
-🎧 Music &nbsp;&nbsp;|&nbsp;&nbsp; 🌸 Anime &nbsp;&nbsp;|&nbsp;&nbsp; 📖 Reading &nbsp;&nbsp;|&nbsp;&nbsp; 🎮 Video Games
+| Area | Focus |
+|---|---|
+| 💻 Programming | C, Python, Java and JavaScript |
+| 🌐 Web Development | HTML, CSS and frontend basics |
+| 🗄️ Databases | Queries, data management and backend connections |
+| 🧠 Projects | Building practical and academic applications |
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Hobbies and Interests
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=Morales-Soto-Fernando&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<br><br>
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Morales-Soto-Fernando&layout=compact&theme=tokyonight&hide_border=true" />
+🎧 Music &nbsp;&nbsp;|&nbsp;&nbsp; 🌸 Anime &nbsp;&nbsp;|&nbsp;&nbsp; 📖 Reading &nbsp;&nbsp;|&nbsp;&nbsp; 🎮 Video Games
 
 </div>
 
