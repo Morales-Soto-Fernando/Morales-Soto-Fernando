@@ -4,9 +4,7 @@
 
 ### Computer Engineering Student | Developer | Technology Enthusiast
 
-I'm currently studying **Computer Engineering** and I’m learning how to build useful projects with programming, web development and technology.
 
-I enjoy learning new things, creating projects, listening to music, watching anime, reading and playing video games.
 
 </div>
 
