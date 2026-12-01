@@ -16,10 +16,7 @@
 - 🌐 Interested in web development and technology
 - 🗄️ Learning about databases and backend development
 - 🎧 I enjoy listening to music
-- 🌸 I like watching anime
 - 📖 I enjoy reading
-- 🎮 I like playing video games
-- 📚 Always learning and improving through projects
 
 ---
 
