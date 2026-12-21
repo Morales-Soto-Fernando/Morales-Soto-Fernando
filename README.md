@@ -35,7 +35,7 @@ I am studying Computer Engineering at the Faculty of Engineering at UNAM, Mexico
 - 🎓 Computer Engineering student at Facultad de Ingeniería, UNAM
 - 💻 Building Python utilities, networking scripts, and academic projects
 - 🗄️ Practicing SQL, data management, and backend fundamentals
-- 🎧 Music, 📖 Reading, 🌸 Anime & 🎮 Games
+- 🎧 Music, 📖 Reading & 🎮 Games
 
 <div align="center">
 
