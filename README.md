@@ -12,22 +12,20 @@ I am studying Computer Engineering at the Faculty of Engineering at UNAM, Mexico
 
 <br/><br/>
 
-<!-- Fila superior: Streak / Contributions -->
 <img
   src="https://streak-stats.demolab.com/?user=Morales-Soto-Fernando&theme=dark&hide_border=true&border_radius=10"
   alt="GitHub Streak"
 />
 
-<br/>
+<br/><br/>
 
-<!-- Fila inferior: Stats (izquierda) + Top Languages (derecha) -->
 <img
-  height="180em"
-  src="https://github-readme-stats.vercel.app/api?username=Morales-Soto-Fernando&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true"
+  height="165"
+  src="https://github-readme-stats.vercel.app/api?username=Morales-Soto-Fernando&show_icons=true&theme=dark&hide_border=true"
   alt="GitHub Stats"
 />
 <img
-  height="180em"
+  height="165"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=Morales-Soto-Fernando&layout=compact&langs_count=6&theme=dark&hide_border=true"
   alt="Top Languages"
 />
@@ -46,8 +44,9 @@ I am studying Computer Engineering at the Faculty of Engineering at UNAM, Mexico
 <a href="https://github.com/Morales-Soto-Fernando">
   <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub" />
 </a>
+&nbsp;
 <a href="mailto:ferms1224@gmail.com">
-  <img src="https://img.shields.io/badge/-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="42" alt="Email" />
+  <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email" />
 </a>
 
 </div>
